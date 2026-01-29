@@ -304,11 +304,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Your Name** - [@yourtwitter](https://twitter.com/yourtwitter) - your.email@example.com
+**Navya Sree Vithanala** - navyas1402@gmail.com
 
-**Project Link**: [https://github.com/yourusername/ai-document-intelligence](https://github.com/yourusername/ai-document-intelligence)
+**Project Link**: [https://github.com/navya-vithanala/ai-document-intelligence](https://github.com/navya-vithanala/ai-document-intelligence)
 
-**Live Demo**: [https://yourusername.github.io/ai-document-intelligence](https://yourusername.github.io/ai-document-intelligence)
+**Live Demo**: [https://navya-vithanala.github.io/ai-document-intelligence](https://navya-vithanala.github.io/ai-document-intelligence)
 
 ---
 
@@ -329,22 +329,6 @@ Perfect for:
 - 🎓 Learning AI integration
 - 🚀 Startup MVP
 
----
-
-## ⭐ Star History
-
-If you found this project helpful, please consider giving it a star!
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/ai-document-intelligence&type=Date)](https://star-history.com/#yourusername/ai-document-intelligence&Date)
-
----
-
-## 📈 Stats
-
-![GitHub repo size](https://img.shields.io/github/repo-size/yourusername/ai-document-intelligence)
-![GitHub stars](https://img.shields.io/github/stars/yourusername/ai-document-intelligence?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/ai-document-intelligence?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/ai-document-intelligence)
 
 ---
 
